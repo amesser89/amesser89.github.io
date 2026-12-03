@@ -315,6 +315,48 @@ h2 {
   font: 11px var(--mono);
   color: #c2d4c7;
 }
+.walkthrough {
+  padding: 30px 38px 36px;
+  background: #183b2c;
+  border-top: 1px solid #ffffff30;
+}
+.walkthrough-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.walkthrough-heading h4 {
+  font: 700 22px var(--head);
+  margin: 0;
+}
+.walkthrough-heading span {
+  font: 10px var(--mono);
+  letter-spacing: .1em;
+  color: #a8c6b1;
+}
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #101b15;
+  border: 1px solid #547765;
+}
+.video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.walkthrough-note {
+  margin: 13px 0 0;
+  color: #c6d7ca;
+  font-size: 13px;
+}
 .project-details {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -486,7 +528,7 @@ footer {
   .wrap {
     width: calc(100% - 30px);
   }
-  .project-head,.project-diagram,.project-details,.project-footer {
+  .project-head,.project-diagram,.project-details,.project-footer,.walkthrough {
     padding-left: 20px;
     padding-right: 20px;
   }
@@ -522,7 +564,9 @@ footer {
 <section class="section" id="projects"><div class="section-heading"><span class="number">02</span><h2>One project that says a lot</h2></div><p class="section-lede">Harmonize Hub is my independent application project. It grew from seeing the operational side of community harm-reduction work and thinking through how those moving pieces could fit together.</p>
 <div class="project"><div class="project-head"><div><div class="eyebrow project-eyebrow">INDEPENDENT PROJECT / IN DEVELOPMENT</div><h3>Harmonize Hub</h3><p>A connected workspace concept for the everyday operations of a community program. Intake, fulfillment, inventory, records, reporting, and the administrative work around them, brought into a single system.</p></div><span class="project-tag">DESKTOP BUILD · ELECTRON</span></div>
 <div class="project-diagram"><div class="diagram-label">SYSTEM MAP / CONCEPTUAL OVERVIEW, NOT A SCREENSHOT</div><div class="system"><div><small>01 / INTAKE</small><strong>Requests</strong><span>SSP · Naloxone</span></div><div><small>02 / OPERATIONS</small><strong>Fulfillment</strong><span>Orders · Inventory · Clients</span></div><div><small>03 / PROGRAM</small><strong>Awareness</strong><span>Alerts · Drug checking</span></div><div><small>04 / ADMIN</small><strong>Sustainability</strong><span>Grants · Finance · Impact</span></div></div></div>
-<div class="project-details"><div><h4>What I'm working through</h4><p>How modules relate, where information belongs, what needs to be recorded, and how a program can get a useful overview without bouncing between disconnected tools.</p></div><div><h4>My role</h4><p>Workflow thinking, product structure, application development, testing, and iteration. The project began in Base44 and has been moved into an Electron desktop build for continued development.</p></div></div><div class="project-footer"><span>WORKFLOW DESIGN · APPLICATION BUILD · ITERATIVE DEVELOPMENT</span><span>ONGOING, NOT CLAIMED AS PRODUCTION DEPLOYED</span></div></div>
+<div class="project-details"><div><h4>What I'm working through</h4><p>How modules relate, where information belongs, what needs to be recorded, and how a program can get a useful overview without bouncing between disconnected tools.</p></div><div><h4>My role</h4><p>Workflow thinking, product structure, application development, testing, and iteration. The project began in Base44 and has been moved into an Electron desktop build for continued development.</p></div></div>
+<div class="walkthrough"><div class="walkthrough-heading"><h4>Product walkthrough</h4><span>APPLICATION DEMONSTRATION</span></div><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/XekxlmixCRA" title="Harmonize Hub application walkthrough" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><p class="walkthrough-note">A guided look at the application, its connected workflows, and the operational areas the project is designed to bring together.</p></div>
+<div class="project-footer"><span>WORKFLOW DESIGN · APPLICATION BUILD · ITERATIVE DEVELOPMENT</span><span>ONGOING, NOT CLAIMED AS PRODUCTION DEPLOYED</span></div></div>
 </section>
 <section class="section" id="experience"><div class="section-heading"><span class="number">03</span><h2>Experience that carries over</h2></div><div class="tiles"><article class="tile"><span class="tile-no">OPERATIONS</span><h3>Workflows & process</h3><p>Management and operational roles taught me to deal with real constraints: time, people, inventory, competing priorities, and processes that need to work on ordinary busy days.</p></article><article class="tile"><span class="tile-no">QUALITY</span><h3>Review & accuracy</h3><p>Quality-focused work sharpened my eye for inconsistencies, missed details, repeatable checks, and documenting what needs correction.</p></article><article class="tile"><span class="tile-no">TECHNOLOGY</span><h3>Troubleshooting</h3><p>Hands-on support experience with computers, software, system setup, Windows and Linux environments, and the patience to diagnose rather than guess.</p></article><article class="tile"><span class="tile-no">PROGRAM WORK</span><h3>Context matters</h3><p>Experience with community program operations gave me practical context for how requests, supplies, fulfillment, and reporting connect, and why tools need to fit the people using them.</p></article></div></section>
 <section class="section" id="credential"><div class="section-heading"><span class="number">04</span><h2>Technical foundation</h2></div><div class="certificate-layout"><div class="certificate-details"><div class="cred-meta">Completed · July 18, 2025</div><h3>Google IT Support Professional Certificate</h3><p>Five courses covering technical support, networking, operating systems, system administration, and IT security.</p><a class="credential-links" href="https://coursera.org/verify/professional-cert/KIOPI769HJ48" target="_blank" rel="noopener">Verify on Coursera ↗</a><div class="credly-badge"><div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="74ea2201-7f23-48e1-bd6f-4a8645ea3c38" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script></div></div><div class="certificate-viewer"><iframe src="assets/google-it-support.pdf#view=FitH" title="Google IT Support Professional Certificate" loading="lazy"></iframe></div></div></section>
