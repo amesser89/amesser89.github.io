@@ -474,6 +474,9 @@ h2 {
 .credly-badge {
   margin-top: 22px;
   min-height: 270px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
 }
 .certificate-viewer {
   border: 1px solid var(--line);
@@ -582,7 +585,9 @@ footer {
     padding: 22px;
   }
   .certificate-viewer {
-    height: 70vh;
+    height: 58vh;
+    min-height: 380px;
+    max-height: 560px;
   }
   .tiles {
     grid-template-columns: 1fr;
